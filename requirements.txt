@@ -1,0 +1,8 @@
+# Burp MCP Toolkit (zalakamal08 Edition) - Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Required for scope validation
+pyyaml>=6.0
+
+# Testing
+pytest>=7.0
